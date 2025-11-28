@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: order-service
+
+product:
+  base-url: http://product-service:8081
+
+server:
+  port: 8082
